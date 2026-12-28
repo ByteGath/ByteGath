@@ -23,3 +23,6 @@ I added Windows dialog detection and a way to recover multicam clips after timec
 
 **[Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit)** &nbsp;·&nbsp; [<img align="absmiddle" alt="Subtitle Edit GitHub stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FSubtitleEdit%2Fsubtitleedit&amp;query=%24.stargazers_count&amp;label=%E2%98%85&amp;labelColor=104C41&amp;color=A4ECD1">](https://github.com/SubtitleEdit/subtitleedit/stargazers)<br>
 I fixed `End` and `Shift+End` jumping to the wrong line in right-to-left subtitles.
+
+**[calibre](https://github.com/kovidgoyal/calibre)** &nbsp;·&nbsp; [<img align="absmiddle" alt="calibre GitHub stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fkovidgoyal%2Fcalibre&amp;query=%24.stargazers_count&amp;label=%E2%98%85&amp;labelColor=104C41&amp;color=A4ECD1">](https://github.com/kovidgoyal/calibre/stargazers)<br>
+I fixed CSV and XML catalog exports that silently failed with uppercase file extensions.
