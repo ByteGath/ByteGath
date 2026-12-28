@@ -1,5 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 276" role="img" aria-label="ByteGath — just a guy making stuff">
+<svg id="still" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 276" role="img" aria-label="ByteGath — just a guy making stuff">
 <title>ByteGath</title>
+<style>
+/* The original landscape is the still frame for reduced motion and static viewers. */
+@media (prefers-reduced-motion: no-preference) {
+  .clouds { animation: drift 17s ease-in-out infinite alternate; }
+  .wisps { animation: drift 24s ease-in-out -8s infinite alternate; }
+
+  .stars path { animation: twinkle 7s ease-in-out infinite; }
+  .stars path:nth-child(even) { animation-delay: -3s; }
+  .stars path:nth-child(3n) { animation-delay: -5s; }
+  .stars path:nth-child(5) { animation-delay: -1s; }
+
+  .flock { animation: glide 22s ease-in-out infinite; }
+  .flock path { animation: flap 3.6s steps(1, end) infinite; }
+  .flock path:nth-child(2) { animation-delay: -1.3s; }
+  .flock path:nth-child(3) { animation-delay: -2s; }
+
+  .water path:nth-child(4n+1) { animation: ripple 3s ease-in-out infinite alternate; }
+  .water path:nth-child(8n+1) { animation-delay: -3s; }
+  .water path:nth-child(3n) { animation: ripple 4s ease-in-out -2s infinite alternate-reverse; }
+}
+
+@keyframes drift {
+  to { transform: translateX(-6px); }
+}
+@keyframes twinkle {
+  0%, 35%, 100% { opacity: 1; }
+  17% { opacity: .35; }
+}
+@keyframes glide {
+  0%, 100% { transform: translate(0, 0); }
+  30% { transform: translate(8px, -2px); }
+  55% { transform: translate(12px, 0); }
+  80% { transform: translate(4px, 1px); }
+}
+/* Keep the bodies on the same row as the wingtips change position. */
+@keyframes flap {
+  0%, 32%, 100% { d: path("M0 0h1v1h-1zM4 0h1v1h-1zM1 1h3v1h-3z"); }
+  8%, 24% { d: path("M0 1h5v1h-5z"); }
+  16% { d: path("M0 2h1v1h-1zM4 2h1v1h-1zM1 1h3v1h-3z"); }
+}
+@keyframes ripple {
+  from { opacity: .5; transform: translateX(-1px); }
+  to { opacity: 1; transform: translateX(1px); }
+}
+/* Some browsers apply the page motion preference only to the surrounding picture. */
+svg:target * { animation: none !important; }
+</style>
 <defs>
 <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".65">
 <stop stop-color="#dfffcc"/>
@@ -13,6 +60,7 @@
 <g clip-path="url(#round)">
 <rect width="1080" height="276" fill="url(#sky)"/>
 <g transform="scale(6)" shape-rendering="crispEdges">
+<g class="stars">
 <path transform="translate(6 7) scale(1)" fill="#fffef1" d="M2 0h1v1h-1zM2 1h1v1h-1zM0 2h5v1h-5zM2 3h1v1h-1zM2 4h1v1h-1z"/>
 <path transform="translate(28 3) scale(1)" fill="#fffef1" d="M2 0h1v1h-1zM2 1h1v1h-1zM0 2h5v1h-5zM2 3h1v1h-1zM2 4h1v1h-1z"/>
 <path transform="translate(78 6) scale(1)" fill="#fffef1" d="M2 0h1v1h-1zM2 1h1v1h-1zM0 2h5v1h-5zM2 3h1v1h-1zM2 4h1v1h-1z"/>
@@ -20,6 +68,7 @@
 <path transform="translate(121 5) scale(1)" fill="#fffef1" d="M2 0h1v1h-1zM2 1h1v1h-1zM0 2h5v1h-5zM2 3h1v1h-1zM2 4h1v1h-1z"/>
 <path transform="translate(165 4) scale(1)" fill="#fffef1" d="M2 0h1v1h-1zM2 1h1v1h-1zM0 2h5v1h-5zM2 3h1v1h-1zM2 4h1v1h-1z"/>
 <path transform="translate(175 12) scale(1)" fill="#fffef1" d="M2 0h1v1h-1zM2 1h1v1h-1zM0 2h5v1h-5zM2 3h1v1h-1zM2 4h1v1h-1z"/>
+</g>
 <rect x="33" y="11" width="1" height="1" fill="#ffffff" opacity="0.7"/>
 <rect x="47" y="16" width="1" height="1" fill="#ffffff" opacity="0.7"/>
 <rect x="136" y="2" width="1" height="1" fill="#ffffff" opacity="0.7"/>
@@ -85,17 +134,21 @@
 <rect x="66" y="13" width="1" height="1" fill="#ffffff" opacity="0.7"/>
 <rect x="23" y="23" width="1" height="1" fill="#ffffff" opacity="0.7"/>
 <rect x="42" y="18" width="1" height="1" fill="#ffffff" opacity="0.7"/>
+<g class="clouds">
 <path transform="translate(87 9) scale(1)" fill="#f3fff1" d="M8 0h5v1h-5zM5 1h10v1h-10zM4 2h13v1h-13zM20 2h4v1h-4zM2 3h23v1h-23zM0 4h27v1h-27z"/>
 <path transform="translate(155 16) scale(1)" fill="#f3fff1" d="M8 0h5v1h-5zM5 1h10v1h-10zM4 2h13v1h-13zM20 2h4v1h-4zM2 3h23v1h-23zM0 4h27v1h-27z"/>
 <path transform="translate(-14 18) scale(1)" fill="#f3fff1" d="M8 0h5v1h-5zM5 1h10v1h-10zM4 2h13v1h-13zM20 2h4v1h-4zM2 3h23v1h-23zM0 4h27v1h-27z"/>
+</g>
 <circle cx="142" cy="16" r="12" fill="#fffccd" opacity=".35"/>
 <circle cx="142" cy="16" r="10" fill="#fffbe3"/>
+<g class="wisps">
 <path fill="#f7ffea" d="M122 16h14v1h-14Z"/>
 <path fill="#f7ffea" d="M130 17h5v1h-5Z"/>
 <path fill="#f7ffea" d="M147 21h18v1h-18Z"/>
 <path fill="#f7ffea" d="M157 22h4v1h-4Z"/>
 <path fill="#f7ffea" d="M89 15h6v1h-6Z"/>
 <path fill="#f7ffea" d="M2 24h4v1h-4Z"/>
+</g>
 <path d="M0 30H1V31H3V32H5V33H6V34H8V35H9V36H11V37H14V39H16V40H17V41H19V42H22V43H31V44H32V43H35V42H36V43H39V44H40V43H43V42H44V43H47V44H48V43H57V42H58V43H61V44H62V43H65V42H66V43H69V44H70V43H78V41H79V40H81V39H82V38H84V37H85V36H86V34H87V33H89V32H91V31H92V30H93V29H96V30H97V31H99V32H101V31H102V30H103V29H105V28H106V27H107V26H108V24H109V23H111V22H112V21H113V20H114V19H115V18H116V17H118V19H119V20H120V21H121V22H122V23H123V22H125V21H128V20H129V21H131V22H132V23H133V24H134V25H135V26H136V27H138V28H140V30H141V31H142V32H143V33H145V32H146V31H149V30H151V29H152V28H153V27H155V26H158V25H159V24H160V23H161V22H163V21H166V20H167V19H170V20H172V21H177V22H178V23H181V47H0Z" fill="#90dcca"/>
 <rect x="0" y="31" width="1" height="1" fill="#a2ebcf" opacity="0.8"/>
 <rect x="7" y="37" width="2" height="1" fill="#a2ebcf" opacity="0.8"/>
@@ -302,6 +355,7 @@
 <path fill="#5bc6a3" d="M177 22h1v1h-1Z"/>
 <path fill="#5bc6a3" d="M177 23h1v1h-1Z"/>
 <path d="M0 36H180V46H0Z" fill="#9ce5dc"/>
+<g class="water">
 <path fill="#ebffe0" d="M96 42h4v1h-4Z"/>
 <path fill="#70d4c8" d="M119 43h9v1h-9Z"/>
 <path fill="#70d4c8" d="M153 37h3v1h-3Z"/>
@@ -338,6 +392,7 @@
 <path fill="#70d4c8" d="M91 39h8v1h-8Z"/>
 <path fill="#70d4c8" d="M118 42h9v1h-9Z"/>
 <path fill="#70d4c8" d="M83 38h6v1h-6Z"/>
+</g>
 <path d="M0 35H1V36H6V37H9V38H14V39H16V40H17V41H18V40H22V41H30V42H35V41H36V42H39V43H40V42H43V41H44V42H47V43H48V42H57V41H58V42H64V41H69V42H70V41H73V40H74V41H78V40H84V39H86V38H92V37H96V38H104V39H105V40H110V41H112V42H113V43H117V44H118V45H120V46H126V47H131V46H136V45H138V44H144V43H145V42H147V41H150V40H152V39H153V38H155V37H158V36H160V35H166V34H169V33H170V34H171V33H174V32H177V31H178V32H180V31H181V47H0Z" fill="#248975"/>
 <rect x="1" y="38" width="2" height="1" fill="#19755d" opacity="0.8"/>
 <rect x="6" y="38" width="1" height="1" fill="#53b58b" opacity="0.8"/>
@@ -682,9 +737,11 @@
 <path fill="#0d5146" d="M179 33h1v1h-1Z"/>
 <path fill="#0d5146" d="M178 34h3v1h-3Z"/>
 <path fill="#0d5146" d="M178 35h3v1h-3Z"/>
+<g class="flock">
 <path transform="translate(123 13) scale(1)" fill="#186455" d="M0 0h1v1h-1zM4 0h1v1h-1zM1 1h3v1h-3z"/>
 <path transform="translate(126 11) scale(1)" fill="#186455" d="M0 0h1v1h-1zM4 0h1v1h-1zM1 1h3v1h-3z"/>
 <path transform="translate(129 12) scale(1)" fill="#186455" d="M0 0h1v1h-1zM4 0h1v1h-1zM1 1h3v1h-3z"/>
+</g>
 </g>
 <g shape-rendering="crispEdges">
 <path d="M0 0h4v1h-4zM0 1h2v1h-2zM4 1h1v1h-1zM0 2h2v1h-2zM4 2h1v1h-1zM0 3h4v1h-4zM0 4h2v1h-2zM4 4h1v1h-1zM0 5h2v1h-2zM4 5h1v1h-1zM0 6h4v1h-4zM6 2h2v1h-2zM10 2h1v1h-1zM6 3h2v1h-2zM10 3h1v1h-1zM6 4h2v1h-2zM10 4h1v1h-1zM7 5h4v1h-4zM10 6h1v1h-1zM6 7h1v1h-1zM10 7h1v1h-1zM7 8h3v1h-3zM13 0h1v1h-1zM12 1h2v1h-2zM12 2h4v1h-4zM12 3h2v1h-2zM12 4h2v1h-2zM12 5h2v1h-2zM13 6h3v1h-3zM18 2h3v1h-3zM17 3h2v1h-2zM21 3h1v1h-1zM17 4h5v1h-5zM17 5h2v1h-2zM18 6h4v1h-4zM24 0h4v1h-4zM23 1h2v1h-2zM23 2h2v1h-2zM23 3h2v1h-2zM26 3h2v1h-2zM23 4h2v1h-2zM27 4h1v1h-1zM23 5h2v1h-2zM27 5h1v1h-1zM24 6h4v1h-4zM30 2h3v1h-3zM33 3h1v1h-1zM30 4h4v1h-4zM29 5h2v1h-2zM33 5h1v1h-1zM30 6h4v1h-4zM36 0h1v1h-1zM35 1h2v1h-2zM35 2h4v1h-4zM35 3h2v1h-2zM35 4h2v1h-2zM35 5h2v1h-2zM36 6h3v1h-3zM40 0h2v1h-2zM40 1h2v1h-2zM40 2h4v1h-4zM40 3h2v1h-2zM44 3h1v1h-1zM40 4h2v1h-2zM44 4h1v1h-1zM40 5h2v1h-2zM44 5h1v1h-1zM40 6h2v1h-2zM44 6h1v1h-1z" transform="translate(86 73) scale(9)" fill="#71cca1"/>
