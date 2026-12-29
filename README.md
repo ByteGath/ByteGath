@@ -21,6 +21,9 @@ A GitHub extension for filtering forks, pinning repos, and sorting pull requests
 **[calibre](https://github.com/kovidgoyal/calibre)** &nbsp;·&nbsp; [<img align="absmiddle" alt="calibre GitHub stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fkovidgoyal%2Fcalibre&amp;query=%24.stargazers_count&amp;label=%E2%98%85&amp;labelColor=104C41&amp;color=A4ECD1">](https://github.com/kovidgoyal/calibre/stargazers)<br>
 A desktop app for organizing, reading, and converting ebooks.
 
+**[ImageGlass](https://github.com/d2phap/ImageGlass)** &nbsp;·&nbsp; [<img align="absmiddle" alt="ImageGlass GitHub stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2Fd2phap%2FImageGlass&amp;query=%24.stargazers_count&amp;label=%E2%98%85&amp;labelColor=104C41&amp;color=A4ECD1">](https://github.com/d2phap/ImageGlass/stargazers)<br>
+An image viewer for browsing photos and graphics in over 90 formats.
+
 **[Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit)** &nbsp;·&nbsp; [<img align="absmiddle" alt="Subtitle Edit GitHub stars" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FSubtitleEdit%2Fsubtitleedit&amp;query=%24.stargazers_count&amp;label=%E2%98%85&amp;labelColor=104C41&amp;color=A4ECD1">](https://github.com/SubtitleEdit/subtitleedit/stargazers)<br>
 An editor for creating, translating, and syncing subtitles with video.
 
